@@ -1,0 +1,38 @@
+body{
+    background-color:cornflowerblue;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+h1{
+    color:darkslateblue;
+    text-align:center;
+    font-size:50px;
+}
+
+p{
+    color:aliceblue;
+    text-align:left;
+    font-size: 22px;
+}
+
+img{
+    width:500px;
+    display:block;
+    margin: auto;
+    border-radius: 20px;
+}
+
+button{
+    background-color: blue;
+    color:azure;
+    border: none;
+    padding:15px 30px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor:pointer;
+}
+
+button:hover{
+    background-color: navy;
+}
+
